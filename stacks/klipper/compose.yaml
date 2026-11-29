@@ -87,6 +87,8 @@ services:
     ports:
       # Port d'accès à Mainsail (LAN uniquement, filtré dans nginx.conf).
       - "${MAINSAIL_BIND:-0.0.0.0}:${MAINSAIL_PORT:-80}:80"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # /webcam/ → ustreamer sur l'hôte
     volumes:
       - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
     logging:

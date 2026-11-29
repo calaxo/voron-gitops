@@ -1,5 +1,5 @@
 # =============================================================================
-# Stack « camera » — SQUELETTE, DÉSACTIVÉ (profil "todo" : rien ne démarre par défaut)
+# Stack « camera » — ustreamer (caméra USB HBVCAM FHD, posée le 29/11 dans un coin bas)
 # =============================================================================
 # TODO(camera) :
 #   1. Brancher la caméra, repérer son chemin stable : ls -l /dev/v4l/by-id/
@@ -16,17 +16,16 @@ name: camera
 services:
   ustreamer:
     image: mkuf/ustreamer:v6.67-5-g11fd828
-    profiles: ["todo"]
     restart: unless-stopped
     command:
       - --host=0.0.0.0
       - --port=8080
       - --slowdown
       - --device=/dev/webcam
-      - --resolution=1280x720
+      - --resolution=1920x1080
       - --format=MJPEG
-      - --desired-fps=30
+      - --desired-fps=15
     devices:
-      - ${CAMERA_DEVICE:-/dev/video0}:/dev/webcam
+      - ${CAMERA_DEVICE:-/dev/v4l/by-id/usb-Vimicro_Corp._HBVCAM_FHD_CAMERA-video-index0}:/dev/webcam
     ports:
       - "${CAMERA_BIND:-0.0.0.0}:${CAMERA_PORT:-8080}:8080"
