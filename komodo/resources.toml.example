@@ -39,19 +39,20 @@ LOCAL_CONFIG_DIR=/etc/voron-gitops/klipper-local
 path = "nginx.conf"
 requires = "Redeploy"
 
-# --- Squelettes désactivés (profil "todo" dans les compose) -------------------
-# [[stack]]
-# name = "voron-camera"
-# [stack.config]
-# server = "CHANGE_ME_SERVER_NAME"
-# repo = "CHANGE_ME_OWNER/voron-gitops"
-# run_directory = "stacks/camera"
-# file_paths = ["compose.yaml"]
-# environment = """
-# CAMERA_DEVICE=/dev/v4l/by-id/CHANGE_ME-video-index0
-# CAMERA_PORT=8080
-# """
-#
+# --- Caméra (active depuis le 29/11/2026) -------------------------------------
+[[stack]]
+name = "voron-camera"
+[stack.config]
+server = "CHANGE_ME_SERVER_NAME"
+repo = "CHANGE_ME_OWNER/voron-gitops"
+run_directory = "stacks/camera"
+file_paths = ["compose.yaml"]
+# CAMERA_DEVICE a une valeur par défaut dans compose.yaml (chemin by-id de la HBVCAM).
+environment = """
+CAMERA_PORT=8080
+"""
+
+# --- Squelette désactivé (profil "todo" dans le compose) ----------------------
 # [[stack]]
 # name = "voron-obico"
 # [stack.config]
