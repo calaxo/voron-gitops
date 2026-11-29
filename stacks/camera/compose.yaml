@@ -20,11 +20,11 @@ services:
     command:
       - --host=0.0.0.0
       - --port=8080
-      - --slowdown
       - --device=/dev/webcam
       - --resolution=1920x1080
       - --format=MJPEG
       - --desired-fps=15
+      - --device-timeout=5   # la HBVCAM met >1 s à sortir sa 1re image (défaut 1 s → boucle de timeouts)
     devices:
       - ${CAMERA_DEVICE:-/dev/v4l/by-id/usb-Vimicro_Corp._HBVCAM_FHD_CAMERA-video-index0}:/dev/webcam
     ports:
