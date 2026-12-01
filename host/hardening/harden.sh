@@ -100,6 +100,9 @@ install -d /etc/systemd/system.conf.d
 install -m 0644 "$HERE/systemd/50-watchdog.conf" /etc/systemd/system.conf.d/
 systemctl daemon-reexec
 
+echo "==> SSD : /tmp, swap et /var/log en RAM"
+bash "$HERE/ssd-ram.sh"
+
 echo "==> État"
 ls /dev/watchdog0 >/dev/null 2>&1 && echo "   watchdog: $(cat /sys/class/watchdog/watchdog0/identity 2>/dev/null)" || echo "   watchdog: absent"
 apt-mark showhold | tr '\n' ' '; echo
