@@ -203,5 +203,8 @@
     ],
     "textured_cool_plate_temp_initial_layer": [
         "50"
+    ],
+    "filament_start_gcode": [
+        "; Filament gcode\n; TPU : 1re couche un peu trop ecrasee au cube du 08/12 -> buse +0,03 mm (s'ajoute a la compensation thermique de PRINT_START)\nSET_GCODE_OFFSET Z_ADJUST=0.03"
     ]
 }
