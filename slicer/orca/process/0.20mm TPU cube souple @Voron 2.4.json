@@ -1,0 +1,76 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @Voron",
+    "name": "0.20mm TPU cube souple @Voron 2.4",
+    "print_settings_id": "0.20mm TPU cube souple @Voron 2.4",
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "outer_wall_speed": [
+        "25"
+    ],
+    "inner_wall_speed": [
+        "35"
+    ],
+    "sparse_infill_speed": [
+        "40"
+    ],
+    "internal_solid_infill_speed": [
+        "35"
+    ],
+    "top_surface_speed": [
+        "25"
+    ],
+    "gap_infill_speed": [
+        "25"
+    ],
+    "small_perimeter_speed": [
+        "50%"
+    ],
+    "bridge_speed": [
+        "20"
+    ],
+    "initial_layer_speed": [
+        "20"
+    ],
+    "initial_layer_infill_speed": [
+        "25"
+    ],
+    "slow_down_layers": "1",
+    "default_acceleration": [
+        "1500"
+    ],
+    "outer_wall_acceleration": [
+        "1000"
+    ],
+    "inner_wall_acceleration": [
+        "1500"
+    ],
+    "initial_layer_acceleration": [
+        "500"
+    ],
+    "top_surface_acceleration": [
+        "1000"
+    ],
+    "travel_acceleration": [
+        "3000"
+    ],
+    "wall_loops": "3",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "3",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "reduce_infill_retraction": "1",
+    "reduce_crossing_wall": "1",
+    "initial_layer_line_width": "0.5",
+    "elefant_foot_compensation": "0.1",
+    "seam_position": "aligned",
+    "support_type": "normal(auto)",
+    "enable_support": "0",
+    "notes": "TPU 95A : vitesses 20-40 mm/s (notice OVERTURE), débit borné par le filament à 4 mm3/s. Remplissage gyroïde 20 % : souple dans toutes les directions, sans croisement de lignes qui accroche la buse. Créé le 01/12 par Claude. | 08/12 : cube souple, gyroïde 15 %, 3 parois, 4 dessus / 3 dessous, recouvrement remplissage-paroi 25 % (tenue).",
+    "version": "2.5.1.0",
+    "infill_wall_overlap": "25%"
+}
