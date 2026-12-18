@@ -72,6 +72,10 @@ komodo/                modèle de Resource Sync
 docs/                  historique de calibration, séquences de dock, sécurité
 ```
 
+Le serveur MCP qui laisse un agent IA piloter l'imprimante (il démarre désarmé, avec journal d'audit) ne
+vit plus dans ce dépôt : il a son propre dépôt, [voron-mcp](https://github.com/calaxo/voron-mcp), et ne
+dépend pas de cette configuration.
+
 ## Démarrage rapide
 
 1. **Hôte** : installer Ubuntu (modèle `host/autoinstall/user-data.example`), puis
